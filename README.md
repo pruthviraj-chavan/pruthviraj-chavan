@@ -1,200 +1,160 @@
-<!-- Header Banner -->
+<!-- ═══════════════════════════ HERO ═══════════════════════════ -->
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Pruthviraj%20Chavan&fontSize=60&fontWeight=800&animation=fadeIn&fontColor=ffffff&fontAlignY=55&desc=Python%20Developer%20%7C%20AI%20Engineer%20%7C%20Data%20Scientist&descSize=20&descAlignY=78&descColor=a78bfa" />
-</div>
 
-<!-- Typing Animation -->
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=A78BFA&center=true&vCenter=true&width=600&lines=%F0%9F%A4%96+Building+Agentic+AI+Systems;%E2%9A%A1+Architecting+Scalable+Backends;%F0%9F%93%8A+Transforming+Data+into+Insights;%F0%9F%94%93+Open+Source+Contributor" alt="Typing SVG" />
-</div>
+<img width="100%" src="./assets/hero.svg" alt="Pruthviraj Chavan — animated 3D banner" />
+
+<a href="https://github.com/pruthviraj-chavan">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=2800&pause=700&color=A78BFA&center=true&vCenter=true&multiline=false&repeat=true&width=720&height=50&lines=%F0%9F%A4%96+Building+Agentic+AI+Systems;%E2%9A%A1+Architecting+Scalable+Python+Backends;%F0%9F%A7%A0+LLMs+%E2%80%A2+RAG+%E2%80%A2+LangChain+%E2%80%A2+Multi-Agent+Workflows;%F0%9F%93%8A+Turning+Raw+Data+into+Decisions;%F0%9F%94%93+Open+Source+Contributor" alt="Typing SVG" />
+</a>
 
 <br/>
 
-<!-- Social Badges -->
-<div align="center">
-  <a href="mailto:pruthvirajchavan2002@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/pruthviraj-chavan-5999a4192/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://github.com/pruthviraj-chavan">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://orcid.org/0009-0007-5187-2131">
-    <img src="https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" />
-  </a>
+<a href="mailto:pruthvirajchavan2002@gmail.com"><img src="https://img.shields.io/badge/Gmail-0d1117?style=for-the-badge&logo=gmail&logoColor=EA4335" /></a>
+<a href="https://www.linkedin.com/in/pruthviraj-chavan-5999a4192/"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2" /></a>
+<a href="https://github.com/pruthviraj-chavan"><img src="https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=white" /></a>
+<a href="https://orcid.org/0009-0007-5187-2131"><img src="https://img.shields.io/badge/ORCID-0d1117?style=for-the-badge&logo=orcid&logoColor=A6CE39" /></a>
+<a href="https://instagram.com/pruthvya_07"><img src="https://img.shields.io/badge/Instagram-0d1117?style=for-the-badge&logo=instagram&logoColor=E4405F" /></a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=pruthviraj-chavan&color=a78bfa&style=flat-square&label=PROFILE+VIEWS" />
+<img src="https://img.shields.io/github/followers/pruthviraj-chavan?label=FOLLOWERS&style=flat-square&color=a78bfa&labelColor=0d1117" />
+<img src="https://img.shields.io/badge/Open%20to-Collaborate-a78bfa?style=flat-square&labelColor=0d1117" />
+<img src="https://img.shields.io/badge/Based%20in-Kolhapur%2C%20India%20%F0%9F%87%AE%F0%9F%87%B3-a78bfa?style=flat-square&labelColor=0d1117" />
+
 </div>
 
-<br/>
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%" />
 
----
-
-## 🧑‍💻 About Me
-
-```python
-class PruthvirajChavan:
-    def __init__(self):
-        self.name       = "Pruthviraj Chavan"
-        self.location   = "Kolhapur, India 🇮🇳"
-        self.college    = "Dr. D.Y. Patil Pratishthan's COE, Salokhenagar"
-        self.degree     = "Computer Science Engineering"
-        self.role       = ["Python Developer", "AI Engineer", "Data Scientist"]
-        self.focus      = [
-            "Agentic AI & LLM Systems",
-            "Scalable Python Architectures",
-            "Data-Driven Decision Making",
-        ]
-        self.currently  = "Building intelligent systems that matter 🚀"
-        self.fun_fact   = "I debug with print() and I'm proud of it 😄"
-
-    def say_hi(self):
-        print("Thanks for dropping by! Let's build something amazing together.")
-
-me = PruthvirajChavan()
-me.say_hi()
-```
-
----
-
-## 🛠️ Tech Arsenal
-
-### 💻 Languages & Core
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-121011?style=for-the-badge&logo=gnu-bash&logoColor=white)
-
-### ⚙️ Frameworks & Backend
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-
-### 🤖 AI / ML & Data
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
-
-### ☁️ Cloud & DevOps
-![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-
-### 🗄️ Databases
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
-
----
-
-## 📊 GitHub Analytics
+<!-- ═══════════════════════════ ABOUT ═══════════════════════════ -->
+<div align="center"><img width="80%" src="./assets/h-about.svg" alt="about" /></div>
 
 <div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=pruthviraj-chavan&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117" />
-  &nbsp;
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pruthviraj-chavan&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0d1117" />
+  <img width="90%" src="./assets/terminal.svg" alt="whoami terminal" />
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=pruthviraj-chavan&theme=tokyonight&hide_border=true&background=0d1117&stroke=6A5ACD&ring=6A5ACD&fire=ffd700&currStreakLabel=a78bfa" />
+
+| 🔭 Shipping | 🧠 Exploring | ⚙️ Architecting | 📈 Crunching |
+|:-:|:-:|:-:|:-:|
+| Agentic AI & LLM products | Multi-agent, RAG & evals | FastAPI / Django at scale | Data → decisions |
+
 </div>
+
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%" />
+
+<!-- ═══════════════════════════ STACK ═══════════════════════════ -->
+<div align="center"><img width="80%" src="./assets/h-stack.svg" alt="stack" /></div>
+
+<div align="center">
+
+<h4>💻 Languages</h4>
+<img src="https://skillicons.dev/icons?i=python,js,ts,bash,postgres&perline=10&theme=dark" />
+
+<h4>⚙️ Frameworks & Backend</h4>
+<img src="https://skillicons.dev/icons?i=fastapi,django,flask,nodejs&perline=10&theme=dark" />
+
+<h4>🤖 AI · ML · Data</h4>
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn&perline=10&theme=dark" />
+<br/>
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
+<img src="https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
+<img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" />
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
+
+<h4>☁️ Cloud & DevOps</h4>
+<img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,git,linux,githubactions&perline=10&theme=dark" />
+
+<h4>🗄️ Databases</h4>
+<img src="https://skillicons.dev/icons?i=mongodb,postgres,redis,sqlite&perline=10&theme=dark" />
+
+</div>
+
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%" />
+
+<!-- ═══════════════════════════ 3D CONTRIB ═══════════════════════════ -->
+<div align="center"><img width="80%" src="./assets/h-city.svg" alt="city" /></div>
+
+<div align="center">
+  <img width="100%" src="https://raw.githubusercontent.com/pruthviraj-chavan/pruthviraj-chavan/main/profile-3d-contrib/profile-night-rainbow.svg" alt="3D contribution graph" />
+</div>
+
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%" />
+
+<!-- ═══════════════════════════ STATS ═══════════════════════════ -->
+<div align="center"><img width="80%" src="./assets/h-stats.svg" alt="stats" /></div>
+
+<div align="center">
+
+<img height="175" src="https://github-readme-stats.vercel.app/api?username=pruthviraj-chavan&show_icons=true&include_all_commits=true&count_private=true&rank_icon=github&theme=transparent&hide_border=true&title_color=a78bfa&icon_color=a78bfa&text_color=c9d1d9&ring_color=6a5acd" />
+<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pruthviraj-chavan&layout=compact&langs_count=8&theme=transparent&hide_border=true&title_color=a78bfa&text_color=c9d1d9" />
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=pruthviraj-chavan&theme=tokyonight&hide_border=true&background=0D111700&stroke=6A5ACD&ring=A78BFA&fire=FFD700&currStreakLabel=A78BFA&sideLabels=C9D1D9&dates=8B949E" />
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=pruthviraj-chavan&custom_title=Contribution%20Pulse&bg_color=00000000&color=a78bfa&line=6a5acd&point=ffffff&area=true&area_color=6a5acd&hide_border=true" />
+
+</div>
+
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%" />
+
+<!-- ═══════════════════════════ TROPHIES ═══════════════════════════ -->
+<div align="center"><img width="80%" src="./assets/h-trophy.svg" alt="trophy" /></div>
+
+<div align="center">
+  <img width="100%" src="https://github-profile-trophy.vercel.app/?username=pruthviraj-chavan&theme=tokyonight&no-bg=true&no-frame=true&column=7&margin-w=12&margin-h=12" />
+</div>
+
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%" />
+
+<!-- ═══════════════════════════ PROJECTS ═══════════════════════════ -->
+<div align="center"><img width="80%" src="./assets/h-projects.svg" alt="projects" /></div>
+
+<div align="center">
+
+<a href="https://github.com/pruthviraj-chavan/fortune-technology"><img src="https://github-readme-stats.vercel.app/api/pin/?username=pruthviraj-chavan&repo=fortune-technology&theme=transparent&hide_border=true&title_color=a78bfa&icon_color=a78bfa&text_color=c9d1d9" /></a>
+<a href="https://github.com/pruthviraj-chavan/isp-chatbot"><img src="https://github-readme-stats.vercel.app/api/pin/?username=pruthviraj-chavan&repo=isp-chatbot&theme=transparent&hide_border=true&title_color=a78bfa&icon_color=a78bfa&text_color=c9d1d9" /></a>
+<a href="https://github.com/pruthviraj-chavan/incite_attendance_system"><img src="https://github-readme-stats.vercel.app/api/pin/?username=pruthviraj-chavan&repo=incite_attendance_system&theme=transparent&hide_border=true&title_color=a78bfa&icon_color=a78bfa&text_color=c9d1d9" /></a>
+<a href="https://github.com/pruthviraj-chavan/working_voice_bot_chatgpt"><img src="https://github-readme-stats.vercel.app/api/pin/?username=pruthviraj-chavan&repo=working_voice_bot_chatgpt&theme=transparent&hide_border=true&title_color=a78bfa&icon_color=a78bfa&text_color=c9d1d9" /></a>
+
+</div>
+
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%" />
+
+<!-- ═══════════════════════════ SNAKE ═══════════════════════════ -->
+<div align="center"><img width="80%" src="./assets/h-snake.svg" alt="snake" /></div>
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pruthviraj-chavan/pruthviraj-chavan/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/pruthviraj-chavan/pruthviraj-chavan/output/github-snake.svg" />
+    <img width="100%" alt="contribution snake" src="https://raw.githubusercontent.com/pruthviraj-chavan/pruthviraj-chavan/output/github-snake-dark.svg" />
+  </picture>
+</div>
+
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/aqua.png" width="100%" />
+
+<!-- ═══════════════════════════ CONNECT ═══════════════════════════ -->
+<div align="center"><img width="80%" src="./assets/h-connect.svg" alt="connect" /></div>
+
+<div align="center">
+
+| | Platform | Link |
+|:-:|:--|:--|
+| 📧 | **Email** | [pruthvirajchavan2002@gmail.com](mailto:pruthvirajchavan2002@gmail.com) |
+| 💼 | **LinkedIn** | [pruthviraj-chavan-5999a4192](https://www.linkedin.com/in/pruthviraj-chavan-5999a4192/) |
+| 📸 | **Instagram** | [@pruthvya_07](https://instagram.com/pruthvya_07) |
+| 🔬 | **ORCID** | [0009-0007-5187-2131](https://orcid.org/0009-0007-5187-2131) |
+| 📍 | **Location** | Kolhapur, Maharashtra, India |
 
 <br/>
 
-<div align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=pruthviraj-chavan&theme=react-dark&hide_border=true&bg_color=0d1117&color=a78bfa&line=6A5ACD&point=ffffff&area=true" />
-</div>
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&border=false" />
 
----
+<br/><br/>
 
-## 🏆 GitHub Trophies
-
-<div align="center">
-  <img width="95%" src="https://github-profile-trophy.vercel.app/?username=pruthviraj-chavan&theme=tokyonight&no-frame=true&column=7&margin-w=10" />
-</div>
-
----
-
-## 🚀 Featured Projects
-
-<div align="center">
-
-[![fortune-technology](https://github-readme-stats.vercel.app/api/pin/?username=pruthviraj-chavan&repo=fortune-technology&theme=tokyonight&hide_border=true&bg_color=0d1117)](https://github.com/pruthviraj-chavan/fortune-technology)
-[![isp-chatbot](https://github-readme-stats.vercel.app/api/pin/?username=pruthviraj-chavan&repo=isp-chatbot&theme=tokyonight&hide_border=true&bg_color=0d1117)](https://github.com/pruthviraj-chavan/isp-chatbot)
-
-[![incite_attendance_system](https://github-readme-stats.vercel.app/api/pin/?username=pruthviraj-chavan&repo=incite_attendance_system&theme=tokyonight&hide_border=true&bg_color=0d1117)](https://github.com/pruthviraj-chavan/incite_attendance_system)
-[![working_voice_bot_chatgpt](https://github-readme-stats.vercel.app/api/pin/?username=pruthviraj-chavan&repo=working_voice_bot_chatgpt&theme=tokyonight&hide_border=true&bg_color=0d1117)](https://github.com/pruthviraj-chavan/working_voice_bot_chatgpt)
-
-</div>
-
----
-
-## 📈 Contribution Snake
-
-> ⚙️ **Setup Required (one-time, 2 minutes):**
-> 1. In your `pruthviraj-chavan` repo, go to **Settings → Actions → General → Allow all actions** ✅
-> 2. Create `.github/workflows/snake.yml` with the content from [Platane/snk](https://github.com/Platane/snk#usage)
-> 3. Run the workflow once — the SVG will auto-generate below!
-
-## 🐍 Contribution Snake
-
-![snake gif](https://raw.githubusercontent.com/pruthviraj-chavan/pruthviraj-chavan/output/github-snake.svg)
-
----
-
-## 💬 Connect With Me
-
-<div align="center">
-
-| Platform | Link |
-|----------|------|
-| 📧 Email | [pruthvirajchavan2002@gmail.com](mailto:pruthvirajchavan2002@gmail.com) |
-| 💼 LinkedIn | [pruthviraj-chavan-5999a4192](https://www.linkedin.com/in/pruthviraj-chavan-5999a4192/) |
-| 📸 Instagram | [@pruthvya_07](https://instagram.com/pruthvya_07) |
-| 🔬 ORCID | [0009-0007-5187-2131](https://orcid.org/0009-0007-5187-2131) |
-| 📍 Location | Kolhapur, Maharashtra, India |
-
-</div>
-
----
-
-## 💡 Dev Quote of the Day
-
-<div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" />
-</div>
-
----
-
-<div align="center">
-
-### 👋 Thanks for visiting my profile!
-### 🤝 Open to collaborations on AI/ML and Python , Data Engineering  projects
-
-<br/>
-
-![Profile Views](https://komarev.com/ghpvc/?username=pruthviraj-chavan&color=6A5ACD&style=for-the-badge&label=Profile+Views)
-&nbsp;
-![GitHub followers](https://img.shields.io/github/followers/pruthviraj-chavan?style=for-the-badge&color=6A5ACD&labelColor=0d1117)
-
-<br/>
-
-*"Code is like humor. When you have to explain it, it's bad." — Cory House*
-
-<br/>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer&animation=fadeIn" />
+<img width="100%" src="./assets/footer.svg" alt="Thanks for visiting" />
 
 </div>
